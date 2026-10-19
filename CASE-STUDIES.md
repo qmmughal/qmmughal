@@ -1,6 +1,6 @@
 # Case studies
 
-Two shipped, working tools — not just source code — that show the same architecture discipline as the enterprise starter kits, applied to smaller standalone problems.
+Three shipped, working tools — not just source code — that show the same architecture discipline as the enterprise starter kits, applied to smaller standalone problems.
 
 ## car-maintenance — oil-change tracking on iOS/Android
 
@@ -48,3 +48,20 @@ Repo: [github.com/qmmughal/internet-monitor](https://github.com/qmmughal/interne
 ---
 
 *This page will get real screenshots as they're captured. Until then, treat the "coming soon" notes as accurate status, not filler.*
+
+## Frame — local AI video studio
+
+Turns an idea, a script, or a folder of photos into a narrated, captioned video for Shorts, Reels, or YouTube without a cloud account. The design rule: every step must run on an ordinary laptop, and the app must say plainly what it cannot do.
+
+What it does today:
+
+- **Writes the story locally** — an Ollama model drafts a scene-by-scene storyboard, or a vision model narrates the user's photos. A setup check reads memory and graphics card and installs models that fit (from `qwen3:1.7b` on small machines to 8B models).
+- **Draws without a GPU** — OpenVINO runs an int8 latent consistency model on the CPU: about 15 s per 512×768 image on a laptop, measured. The 1.2 GB safety-checker weights the runtime never loads are skipped, halving the download.
+- **Speaks English and Urdu offline** — Piper voices run in-process via sherpa-onnx; only voices with commercially usable licences are offered. Windows narration falls back to the Urdu voice automatically.
+- **Captions follow the voice** — exact word timings from Windows speech events, or Whisper alignment that keeps the script's spelling. Urdu phrases are shaped right-to-left and never split mid-word.
+- **Ships like a product** — single-process server, Windows installer (per user, installs Python if missing), Linux/macOS scripts, Docker, and CI that builds and smoke-tests each of them.
+
+Bugs found by running it for real, not by reading it: a 1B model leaving captions empty, Urdu translations coming back in Roman script, PyAV 19 breaking faster-whisper, an em dash that stopped Windows PowerShell 5.1 parsing the start script, and the installer missing an installed Python because PowerShell 5.1 strips quotes from native arguments. Each now has a guard or a test.
+
+Repo: [github.com/qmmughal/texttovideo](https://github.com/qmmughal/texttovideo) · [Download v1.2.0](https://github.com/qmmughal/texttovideo/releases/tag/v1.2.0)
+

@@ -65,6 +65,17 @@
 
 ---
 
+#### [Frame](https://github.com/qmmughal/texttovideo) — *Local AI video studio: idea or photos → narrated, captioned video*
+> Storyboards, images, English & Urdu narration, word-synced captions and MP4s for Shorts/Reels/YouTube — all on your own computer, no cloud keys, no GPU required
+
+**Status: v1.2.0 released with a Windows installer, MIT licensed, 43 tests, CI on Windows/Linux/macOS plus Docker and installer builds; verified end to end on a real Windows 11 laptop.** A local Ollama model writes the storyboard (or a vision model narrates your photos), OpenVINO draws scene images on the CPU in ~15 s each, sherpa-onnx speaks English or Urdu offline (only commercially licensed voices), and Whisper or Windows speech times captions word by word before FFmpeg renders every social format in one job. Projects translate between English and Urdu with Urdu script enforced. A setup check reads RAM/GPU and installs models that fit. Honest caveats: Ollama has no text-to-video models, so real AI video clips go through ComfyUI (Wan 2.2 / LTX) and need an NVIDIA GPU — that path is implemented but untested here; Linux, macOS and Docker Compose are CI-verified, not tested on real hardware.
+
+[Source](https://github.com/qmmughal/texttovideo) · [Download](https://github.com/qmmughal/texttovideo/releases/latest) · [Changelog](https://github.com/qmmughal/texttovideo/blob/main/CHANGELOG.md)
+
+`Python` `FastAPI` `Next.js` `TypeScript` `FFmpeg` `Ollama` `OpenVINO` `Whisper` `#text-to-video` `#local-ai` `#urdu`
+
+---
+
 #### [smart-slm-router](https://github.com/qmmughal/smart-slm-router) — *Smart SLM Router & Fallback Proxy*
 > Sub-15ms local classifier & cost-optimizing fallback proxy compatible with OpenAI API
 
