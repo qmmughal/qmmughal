@@ -115,6 +115,8 @@ Production-oriented pipeline with migrations, docker-compose, and a Next.js dash
 
 [npm](https://www.npmjs.com/package/titan-email-mcp) · [Source](https://github.com/qmmughal/titan-email-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.qmmughal/titan-email-mcp) · [Smithery](https://smithery.ai/servers/qmmughal/titan-email-mcp)
 
+[![Titan Email MCP server](https://mcprush.com/badge/titan-email-mcp/card.svg)](https://mcprush.com/to/titan-email-mcp?ref=badge)
+
 `TypeScript` `MCP` `IMAP` `SMTP` `Node.js` `#email` `#claude` `#godaddy`
 
 ---
