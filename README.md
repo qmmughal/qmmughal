@@ -27,9 +27,19 @@
 
 ---
 
+### Focus areas
+
+`#ai-agents` `#llmops` `#mcp` `#claude-code` `#rag` `#ai-security` `#generative-ai` `#local-first` `#dotnet` `#blazor` `#open-source`
+
+---
+
 ## Featured projects
 
-### AI & agents
+**Jump to:** [AI agents & automation](#ai-agents--automation) · [LLM infrastructure & observability](#llm-infrastructure--observability) · [MCP servers & Claude Code skills](#mcp-servers--claude-code-skills) · [Security & privacy](#security--privacy) · [Generative AI](#generative-ai) · [Enterprise .NET & Blazor](#enterprise-net--blazor) · [Databases](#databases) · [Apps & utilities](#apps--utilities) · [Books & learning](#books--learning)
+
+---
+
+### AI agents & automation
 
 #### [UpgradePilot](https://github.com/qmmughal/upgradepilot-core) — *AI-powered upgrade pipeline for .NET, React & Next.js*
 > 20-agent pipeline that upgrades ASP.NET Zero / ABP Framework / .NET, React, and Next.js apps — including mixed .NET+frontend repos — without silently overwriting customizations
@@ -45,9 +55,18 @@
 
 [Website](https://upgradepilot.ai/) · [Source](https://github.com/qmmughal/upgradepilot-core)
 
-`C#` `.NET 10` `React` `Next.js` `Roslyn` `MCP` `ASP.NET Zero` `ABP Framework` `#ai-agents` `#framework-upgrade`
+`C#` `.NET 10` `React` `Next.js` `Roslyn` `MCP` `ASP.NET Zero` `ABP Framework` `#ai-agents` `#multi-agent` `#code-modernization` `#dotnet` `#devtools`
 
 ---
+
+#### [dotnet-agent-framework](https://github.com/qmmughal/dotnet-agent-framework) — *Multi-agent orchestration for .NET*
+> Lightweight agents, tools, and sequential workflows in idiomatic C#
+
+`C#` `.NET` `RAG` `LLM` `#ai-agents` `#multi-agent` `#rag` `#dotnet` `#semantic-kernel`
+
+---
+
+### LLM infrastructure & observability
 
 #### [AgentWire](https://github.com/qmmughal/AgentWire) — *AI Observability & Security Gateway*
 > OpenTelemetry + Wireshark + Cloudflare for AI Agents, LLMs, and MCP servers
@@ -61,7 +80,7 @@
 | 🔓 Prompt injection & PII leaks | **Security Scanner** — regex + Luhn-checked PII, inline on ingest/replay | ✅ live |
 | 🏢 Multi-tenant compliance | **Governance** — RBAC, SSO (OIDC + SAML), immutable audit log | ✅ live |
 
-`C#` `.NET 10` `ASP.NET Core` `SQLite` `SAML2` `OIDC` `#ai-observability` `#mcp` `#open-source`
+`C#` `.NET 10` `ASP.NET Core` `SQLite` `SAML2` `OIDC` `#llmops` `#ai-observability` `#ai-security` `#mcp` `#open-source`
 
 ---
 
@@ -72,18 +91,7 @@
 
 [Source](https://github.com/qmmughal/costwire)
 
-`TypeScript` `Node.js` `Docker` `#llm-costs` `#self-hosted`
-
----
-
-#### [Frame](https://github.com/qmmughal/texttovideo) — *Local AI video studio: idea or photos → narrated, captioned video*
-> Storyboards, images, English & Urdu narration, word-synced captions and MP4s for Shorts/Reels/YouTube — all on your own computer, no cloud keys, no GPU required
-
-**Status: v1.2.0 released with a Windows installer, MIT licensed, 43 tests, CI on Windows/Linux/macOS plus Docker and installer builds; verified end to end on a real Windows 11 laptop.** A local Ollama model writes the storyboard (or a vision model narrates your photos), OpenVINO draws scene images on the CPU in ~15 s each, sherpa-onnx speaks English or Urdu offline (only commercially licensed voices), and Whisper or Windows speech times captions word by word before FFmpeg renders every social format in one job. Projects translate between English and Urdu with Urdu script enforced. A setup check reads RAM/GPU and installs models that fit. Honest caveats: Ollama has no text-to-video models, so real AI video clips go through ComfyUI (Wan 2.2 / LTX) and need an NVIDIA GPU — that path is implemented but untested here; Linux, macOS and Docker Compose are CI-verified, not tested on real hardware.
-
-[Source](https://github.com/qmmughal/texttovideo) · [Download](https://github.com/qmmughal/texttovideo/releases/latest) · [Changelog](https://github.com/qmmughal/texttovideo/blob/main/CHANGELOG.md)
-
-`Python` `FastAPI` `Next.js` `TypeScript` `FFmpeg` `Ollama` `OpenVINO` `Whisper` `#text-to-video` `#local-ai` `#urdu`
+`TypeScript` `Node.js` `Docker` `#llmops` `#llm-costs` `#openai` `#anthropic` `#ollama` `#self-hosted`
 
 ---
 
@@ -92,7 +100,7 @@
 
 Evaluates prompt complexity locally, routes simple queries to SLMs (Ollama/gpt-4o-mini), and automatically escalates complex tasks or errors to Tier-1 models (GPT-4o/Claude 3.5). Reduces API spend by up to 80%.
 
-`Python` `FastAPI` `OpenAI` `Ollama` `#slm-router` `#fallback-proxy`
+`Python` `FastAPI` `OpenAI` `Ollama` `#llm-router` `#llmops` `#slm` `#cost-optimization`
 
 ---
 
@@ -101,23 +109,11 @@ Evaluates prompt complexity locally, routes simple queries to SLMs (Ollama/gpt-4
 
 Production-oriented pipeline with migrations, docker-compose, and a Next.js dashboard.
 
-`Python` `LangChain` `Supabase` `Ollama` `pgvector` `Next.js`
+`Python` `LangChain` `Supabase` `Ollama` `pgvector` `Next.js` `#rag` `#langchain` `#vector-database` `#local-llm`
 
 ---
 
-#### [dotnet-agent-framework](https://github.com/qmmughal/dotnet-agent-framework) — *Multi-agent orchestration for .NET*
-> Lightweight agents, tools, and sequential workflows in idiomatic C#
-
-`C#` `.NET` `RAG` `LLM` `#semantic-kernel`
-
----
-
-#### [mcp-server-template](https://github.com/qmmughal/mcp-server-template) — *Enterprise MCP server starter*
-> TypeScript template with Zod, Vitest, esbuild, and Pino
-
-`TypeScript` `MCP` `Node.js`
-
----
+### MCP servers & Claude Code skills
 
 #### [Titan Email MCP](https://github.com/qmmughal/titan-email-mcp) — *Connect Claude to a Titan Email mailbox over IMAP/SMTP*
 > Published on npm and the official MCP Registry — `npx titan-email-mcp` and any MCP client can read, search, triage, and send mail
@@ -128,7 +124,7 @@ Production-oriented pipeline with migrations, docker-compose, and a Next.js dash
 
 [![Titan Email MCP server](https://mcprush.com/badge/titan-email-mcp/card.svg)](https://mcprush.com/to/titan-email-mcp?ref=badge)
 
-`TypeScript` `MCP` `IMAP` `SMTP` `Node.js` `#email` `#claude` `#godaddy`
+`TypeScript` `MCP` `IMAP` `SMTP` `Node.js` `#mcp-server` `#model-context-protocol` `#claude` `#email` `#godaddy`
 
 ---
 
@@ -139,7 +135,28 @@ Production-oriented pipeline with migrations, docker-compose, and a Next.js dash
 
 [Hosted endpoint](https://tarigri-surgical-mcp-server.vercel.app) · [Source](https://github.com/qmmughal/tarigrisurgical-mcp-server)
 
-`TypeScript` `MCP` `Vercel` `#mcp-server`
+`TypeScript` `MCP` `Vercel` `#mcp-server` `#model-context-protocol` `#claude` `#b2b`
+
+---
+
+#### [mcp-server-template](https://github.com/qmmughal/mcp-server-template) — *Enterprise MCP server starter*
+> TypeScript template with Zod, Vitest, esbuild, and Pino
+
+`TypeScript` `MCP` `Node.js` `#model-context-protocol` `#mcp-server` `#template`
+
+---
+
+#### [aspnetzero-blazor-telerik.skill](https://github.com/qmmughal/aspnetzero-blazor-telerik.skill) — *ANZ / ABP + Telerik Blazor*
+> Agent skill for grafting Blazor + Telerik into ASP.NET Zero (circuit DI, UoW, Metronic seams)
+
+`C#` `Blazor` `Telerik` `ABP Framework` `#claude-code` `#agent-skills` `#blazor` `#aspnetzero`
+
+---
+
+#### [blazor-crud-standards.skill](https://github.com/qmmughal/blazor-crud-standards.skill) — *Blazor CRUD standards*
+> Scaffold/review CRUD against Microsoft Blazor patterns (any hosting model)
+
+`Blazor` `.NET` `#claude-code` `#agent-skills` `#blazor` `#crud`
 
 ---
 
@@ -152,7 +169,7 @@ Production-oriented pipeline with migrations, docker-compose, and a Next.js dash
 
 [PyPI](https://pypi.org/project/egressveil/) · [Source](https://github.com/qmmughal/egressveil) · [Security design](https://github.com/qmmughal/egressveil/blob/main/docs/security-design.md)
 
-`Python` `aiohttp` `Claude Code` `Aider` `#ai-security` `#dlp` `#privacy`
+`Python` `aiohttp` `Claude Code` `Aider` `#ai-security` `#llm-security` `#claude-code` `#dlp` `#secrets-detection` `#privacy`
 
 ---
 
@@ -163,31 +180,49 @@ Production-oriented pipeline with migrations, docker-compose, and a Next.js dash
 
 [Source](https://github.com/qmmughal/iisguard)
 
-`Python` `IIS` `nginx` `Apache` `PHP` `#security` `#waf`
+`Python` `IIS` `nginx` `Apache` `PHP` `#web-security` `#waf` `#blue-team` `#cisa-kev`
 
 ---
 
-### Claude Code skills (Blazor)
+### Generative AI
 
-#### [aspnetzero-blazor-telerik.skill](https://github.com/qmmughal/aspnetzero-blazor-telerik.skill) — *ANZ / ABP + Telerik Blazor*
-> Agent skill for grafting Blazor + Telerik into ASP.NET Zero (circuit DI, UoW, Metronic seams)
+#### [Frame](https://github.com/qmmughal/texttovideo) — *Local AI video studio: idea or photos → narrated, captioned video*
+> Storyboards, images, English & Urdu narration, word-synced captions and MP4s for Shorts/Reels/YouTube — all on your own computer, no cloud keys, no GPU required
 
-#### [blazor-crud-standards.skill](https://github.com/qmmughal/blazor-crud-standards.skill) — *Blazor CRUD standards*
-> Scaffold/review CRUD against Microsoft Blazor patterns (any hosting model)
+**Status: v1.2.0 released with a Windows installer, MIT licensed, 43 tests, CI on Windows/Linux/macOS plus Docker and installer builds; verified end to end on a real Windows 11 laptop.** A local Ollama model writes the storyboard (or a vision model narrates your photos), OpenVINO draws scene images on the CPU in ~15 s each, sherpa-onnx speaks English or Urdu offline (only commercially licensed voices), and Whisper or Windows speech times captions word by word before FFmpeg renders every social format in one job. Projects translate between English and Urdu with Urdu script enforced. A setup check reads RAM/GPU and installs models that fit. Honest caveats: Ollama has no text-to-video models, so real AI video clips go through ComfyUI (Wan 2.2 / LTX) and need an NVIDIA GPU — that path is implemented but untested here; Linux, macOS and Docker Compose are CI-verified, not tested on real hardware.
+
+[Source](https://github.com/qmmughal/texttovideo) · [Download](https://github.com/qmmughal/texttovideo/releases/latest) · [Changelog](https://github.com/qmmughal/texttovideo/blob/main/CHANGELOG.md)
+
+`Python` `FastAPI` `Next.js` `TypeScript` `FFmpeg` `Ollama` `OpenVINO` `Whisper` `#generative-ai` `#text-to-video` `#ai-video` `#local-ai` `#urdu`
 
 ---
 
-### Enterprise .NET
+### Enterprise .NET & Blazor
 
 #### [enterprise-starter-kit-v2](https://github.com/qmmughal/enterprise-starter-kit-v2) — *.NET 10 starter (preferred)*
 > Clean Architecture + CQRS + MediatR + Outbox + ABP patterns + Docker
 
-#### [enterprise-starter-kit](https://github.com/qmmughal/enterprise-starter-kit) — *.NET 8 LTS track*
-> Same patterns on .NET 8 for teams staying on LTS
+`C#` `.NET 10` `MediatR` `ABP Framework` `Docker` `#clean-architecture` `#cqrs` `#ddd` `#dotnet`
 
 ---
 
-### Database & DBA tools
+#### [enterprise-starter-kit](https://github.com/qmmughal/enterprise-starter-kit) — *.NET 8 LTS track*
+> Same patterns on .NET 8 for teams staying on LTS
+
+`C#` `.NET 8` `MediatR` `ABP Framework` `PostgreSQL` `Redis` `#clean-architecture` `#cqrs` `#ddd` `#dotnet`
+
+---
+
+#### [ckeditor5-blazor](https://github.com/qmmughal/ckeditor5-blazor) — *CKEditor 5 for Blazor*
+> Working CKEditor 5 + custom upload adapter for Blazor Server/WASM — **community reference; maintenance welcome**
+
+`Blazor` `CKEditor5` `JavaScript` `#blazor` `#wysiwyg` `#rich-text-editor`
+
+#### Also: [blazor-pdf-generator](https://github.com/qmmughal/blazor-pdf-generator) · [filestack-blazor](https://github.com/qmmughal/filestack-blazor) · [blazor-into-asp-net-core](https://github.com/qmmughal/blazor-into-asp-net-core)
+
+---
+
+### Databases
 
 #### [sql-recyclebin](https://github.com/qmmughal/sql-recyclebin) — *A recycle bin for SQL Server*
 > Undo an accidental `DELETE`/`UPDATE` with one command — no restore, no downtime
@@ -196,25 +231,11 @@ Trigger-based capture with rows stored as JSON, so schema changes never break th
 
 [Live site & pricing](http://sqlrecyclebin.com) · [Demo & docs](https://github.com/qmmughal/sql-recyclebin) · [PowerShell Gallery](https://www.powershellgallery.com/packages/SqlRecycleBin)
 
-`T-SQL` `SQL Server` `PowerShell` `#disaster-recovery` `#dba-tools`
+`T-SQL` `SQL Server` `PowerShell` `#sql-server` `#dba-tools` `#disaster-recovery` `#powershell`
 
 ---
 
-### Blazor libraries & demos
-
-#### [ckeditor5-blazor](https://github.com/qmmughal/ckeditor5-blazor) — *CKEditor 5 for Blazor*
-> Working CKEditor 5 + custom upload adapter for Blazor Server/WASM — **community reference; maintenance welcome**
-
-`Blazor` `CKEditor5` `JavaScript`
-
-#### Also: [blazor-pdf-generator](https://github.com/qmmughal/blazor-pdf-generator) · [filestack-blazor](https://github.com/qmmughal/filestack-blazor) · [blazor-into-asp-net-core](https://github.com/qmmughal/blazor-into-asp-net-core)
-
----
-
-### Automation & tools
-
-#### [media-qa-bot](https://github.com/qmmughal/media-qa-bot) — *Ads campaign reconciliation*
-> Asana (source of truth) vs Google Ads / Meta — catch budget & date setup errors
+### Apps & utilities
 
 #### [Internet Monitor](https://github.com/qmmughal/internet-monitor) — *Local-first internet & Wi-Fi monitor (formerly wifi-monitor)*
 > Answers "why is my internet slow?" and "which app is using it?" — any connection (Wi-Fi, Ethernet, VPN), with evidence for every conclusion
@@ -223,10 +244,21 @@ Trigger-based capture with rows stored as JSON, so schema changes never break th
 
 [Source](https://github.com/qmmughal/internet-monitor) · [Usage guide](https://github.com/qmmughal/internet-monitor/blob/main/docs/USAGE.md) · [What each OS can measure](https://github.com/qmmughal/internet-monitor/blob/main/docs/CAPABILITIES.md)
 
-`Python` `JavaScript` `psutil` `WinRT` `Prometheus` `#networking` `#diagnostics` `#privacy`
+`Python` `JavaScript` `psutil` `WinRT` `Prometheus` `#networking` `#network-monitoring` `#diagnostics` `#local-first` `#privacy`
+
+---
+
+#### [media-qa-bot](https://github.com/qmmughal/media-qa-bot) — *Ads campaign reconciliation*
+> Asana (source of truth) vs Google Ads / Meta — catch budget & date setup errors
+
+`TypeScript` `Asana` `Google Ads` `Meta` `#marketing-automation` `#adtech` `#data-quality`
+
+---
 
 #### [car-maintenance](https://github.com/qmmughal/car-maintenance) — *.NET MAUI reference app*
 > Oil-change tracking on iOS/Android
+
+`C#` `.NET MAUI` `iOS` `Android` `#dotnet-maui` `#mobile-app` `#cross-platform`
 
 ---
 
@@ -239,7 +271,7 @@ Trigger-based capture with rows stored as JSON, so schema changes never break th
 
 [Read the PDF](https://raw.githubusercontent.com/qmmughal/ai-system-design-primer/main/book/The-AI-System-Design-Primer.pdf) · [Source](https://github.com/qmmughal/ai-system-design-primer)
 
-`#ai` `#llm` `#rag` `#system-design` `#interview-prep`
+`#ai` `#llm` `#rag` `#system-design` `#ai-engineering` `#interview-prep`
 
 ---
 
