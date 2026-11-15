@@ -65,6 +65,17 @@
 
 ---
 
+#### [CostWire](https://github.com/qmmughal/costwire) — *Self-hosted LLM usage & cost dashboard*
+> One container, one URL change: a drop-in OpenAI-compatible proxy for OpenAI, Anthropic and Ollama that shows what your AI features actually cost
+
+**Status: Apache-2.0, 100% free (no paid tier), 16 tests covering pricing, storage, the AgentWire contract and an end-to-end proxy run.** Sibling project to AgentWire: CostWire meters the spend, AgentWire inspects the traffic.
+
+[Source](https://github.com/qmmughal/costwire)
+
+`TypeScript` `Node.js` `Docker` `#llm-costs` `#self-hosted`
+
+---
+
 #### [Frame](https://github.com/qmmughal/texttovideo) — *Local AI video studio: idea or photos → narrated, captioned video*
 > Storyboards, images, English & Urdu narration, word-synced captions and MP4s for Shorts/Reels/YouTube — all on your own computer, no cloud keys, no GPU required
 
@@ -118,6 +129,41 @@ Production-oriented pipeline with migrations, docker-compose, and a Next.js dash
 [![Titan Email MCP server](https://mcprush.com/badge/titan-email-mcp/card.svg)](https://mcprush.com/to/titan-email-mcp?ref=badge)
 
 `TypeScript` `MCP` `IMAP` `SMTP` `Node.js` `#email` `#claude` `#godaddy`
+
+---
+
+#### [Tarigri Surgical MCP Server](https://github.com/qmmughal/tarigrisurgical-mcp-server) — *A wholesale catalog over MCP*
+> Lets Claude and other MCP clients search the Tarigri Surgical Instruments catalog, price quantities and draft inquiries
+
+**Status: MIT licensed, 24 tests including protocol-level tests through a real MCP client; verified with the official MCP Inspector over stdio and HTTP; hosted on Vercel.** Not published to npm yet; run it locally with `node` until then.
+
+[Hosted endpoint](https://tarigri-surgical-mcp-server.vercel.app) · [Source](https://github.com/qmmughal/tarigrisurgical-mcp-server)
+
+`TypeScript` `MCP` `Vercel` `#mcp-server`
+
+---
+
+### Security & privacy
+
+#### [EgressVeil](https://github.com/qmmughal/egressveil) — *The local privacy gateway for AI coding agents*
+> Stops secrets, tokens, personal data and internal hostnames from leaving your machine in Claude Code and Aider API traffic: blocked or redacted locally, before the request is sent
+
+**Status: v0.4.0 on PyPI (`pipx install egressveil`), MIT licensed, 318 tests, CI on Python 3.11–3.14 across Windows, Linux and macOS, signed release provenance.** A loopback-only gateway for the Anthropic Messages API and OpenAI-compatible APIs. It inspects every string in each request, applies policy packs and digest-based allowlists, and fails closed on anything it can't inspect. `egressveil run -- claude` sets everything up. Verified against the live APIs (with dummy keys) using Claude Code 2.1.325, Aider 0.86.2 and the official OpenAI and Anthropic SDKs. Honest caveats: detection is heuristic; it only sees API traffic routed through it (not shell, web or MCP traffic); Cursor can't be protected because it sends model requests from its own servers; the OpenClaw setup is documented but not yet verified end to end.
+
+[PyPI](https://pypi.org/project/egressveil/) · [Source](https://github.com/qmmughal/egressveil) · [Security design](https://github.com/qmmughal/egressveil/blob/main/docs/security-design.md)
+
+`Python` `aiohttp` `Claude Code` `Aider` `#ai-security` `#dlp` `#privacy`
+
+---
+
+#### [iisguard](https://github.com/qmmughal/iisguard) — *Web-server defense toolkit*
+> Audit, detect, block, fix and share rules for IIS, nginx, Apache and PHP hosts
+
+**Status: 0.x (pre-1.0), MIT licensed, standard-library-only Python 3.11+ core.** Read-only and dry-run by default: file changes need `--apply` and firewall changes need `--live`. No telemetry; it only goes online for checks you run explicitly. Install from a clone (`pip install .`); a PyPI release is planned.
+
+[Source](https://github.com/qmmughal/iisguard)
+
+`Python` `IIS` `nginx` `Apache` `PHP` `#security` `#waf`
 
 ---
 
@@ -181,6 +227,54 @@ Trigger-based capture with rows stored as JSON, so schema changes never break th
 
 #### [car-maintenance](https://github.com/qmmughal/car-maintenance) — *.NET MAUI reference app*
 > Oil-change tracking on iOS/Android
+
+---
+
+### Books & learning
+
+#### [The AI System Design Primer](https://github.com/qmmughal/ai-system-design-primer) — *Design production AI systems*
+> A 125-page book plus repository for engineers shipping LLM features and preparing for AI system design interviews
+
+**Status: v1.0.0, a living document updated as the field moves. Prose is CC BY-SA 4.0; code samples are MIT.**
+
+[Read the PDF](https://raw.githubusercontent.com/qmmughal/ai-system-design-primer/main/book/The-AI-System-Design-Primer.pdf) · [Source](https://github.com/qmmughal/ai-system-design-primer)
+
+`#ai` `#llm` `#rag` `#system-design` `#interview-prep`
+
+---
+
+### All public repositories
+
+Every public repository on this account, A–Z. Descriptions come from each repository.
+
+| Repository | What it is | Language |
+| --- | --- | --- |
+| [AgentWire](https://github.com/qmmughal/AgentWire) | OpenTelemetry + Wireshark + Cloudflare for AI Agents. Monitor, inspect, secure, replay, and optimize all traffic between Users, AI Agents, LLMs, and MCP Servers. | C# |
+| [ai-system-design-primer](https://github.com/qmmughal/ai-system-design-primer) | Learn how to design production AI systems. Prep for the AI system design interview. | Python |
+| [aspnetboilerplate](https://github.com/qmmughal/aspnetboilerplate) | Fork of [aspnetboilerplate/aspnetboilerplate](https://github.com/aspnetboilerplate/aspnetboilerplate). ASP.NET Boilerplate is a general purpose web application framework specially designed for new modern web applications. It uses already familiar tools and implements best practices. | C# |
+| [aspnetzero-blazor-telerik.skill](https://github.com/qmmughal/aspnetzero-blazor-telerik.skill) | Claude Code Agent Skill for building & reviewing Blazor UI (Telerik) inside ASP.NET Zero / ABP solutions on .NET 10+ | C# |
+| [blazor-crud-standards.skill](https://github.com/qmmughal/blazor-crud-standards.skill) | Claude Code skill that scaffolds and reviews Blazor CRUD interfaces (Blazor Web App, Server, WebAssembly, Hybrid) following Microsoft's official architecture and component patterns. | — |
+| [blazor-into-asp-net-core](https://github.com/qmmughal/blazor-into-asp-net-core) | A comprehensive guide and boilerplate to seamlessly integrate Blazor Server UI into existing ASP.NET Core applications. | C# |
+| [blazor-pdf-generator](https://github.com/qmmughal/blazor-pdf-generator) | A Blazor Server and WebAssembly application designed to generate PDFs using PdfSharp and MigraDoc libraries. It demonstrates how to integrate these libraries to create dynamic PDFs with rich styling. | HTML |
+| [car-maintenance](https://github.com/qmmughal/car-maintenance) | A cross-platform mobile app built with .NET MAUI for iPhone and Android to efficiently manage car maintenance activities, track oil changes, and monitor service schedules. | C# |
+| [ckeditor5-blazor](https://github.com/qmmughal/ckeditor5-blazor) | A ready-to-use integration of CKEditor 5 with Blazor Server and WebAssembly. Quickly add a powerful WYSIWYG rich text editor to your Blazor applications. | JavaScript |
+| [costwire](https://github.com/qmmughal/costwire) | Self-hosted LLM usage & cost dashboard. One Docker container. Drop-in OpenAI-compatible proxy for OpenAI, Anthropic and Ollama. | TypeScript |
+| [dotnet-agent-framework](https://github.com/qmmughal/dotnet-agent-framework) | A lightweight, enterprise-ready multi-agent orchestration framework for the .NET ecosystem. Build autonomous AI agents, equip them with tools, and orchestrate complex RAG workflows in C#. | C# |
+| [egressveil](https://github.com/qmmughal/egressveil) | The local privacy gateway for AI coding agents. Local-first gateway that detects and prevents sensitive data from leaving via supported AI coding agent API connections. | Python |
+| [enterprise-starter-kit](https://github.com/qmmughal/enterprise-starter-kit) | .NET 8 Enterprise Starter Kit — Clean Architecture + CQRS (MediatR) + Transactional Outbox + ABP Framework + PostgreSQL + Redis | C# |
+| [enterprise-starter-kit-v2](https://github.com/qmmughal/enterprise-starter-kit-v2) | Production-grade .NET 10 Enterprise Starter Kit built with Clean Architecture, CQRS, MediatR, and ABP Framework 10.4. | C# |
+| [filestack-blazor](https://github.com/qmmughal/filestack-blazor) | Integrate Filestack file uploading seamlessly into Blazor applications. Features policy & signature generation, basic authentication, and secure file uploads. | HTML |
+| [iisguard](https://github.com/qmmughal/iisguard) | Free MIT-licensed web-server defense toolkit: audit, detect, block, fix, share rules (IIS, nginx, Apache, PHP) | Python |
+| [internet-monitor](https://github.com/qmmughal/internet-monitor) | 📡 Open-source, local-first internet monitor: any connection (Wi-Fi, Ethernet, VPN), per-app data usage, connectivity diagnostics, Wi-Fi details, history & alerts — CLI + dashboard | Python |
+| [langchain-supabase-ingestor](https://github.com/qmmughal/langchain-supabase-ingestor) | A production-grade system that ingests data from REST APIs, processes it with LangChain and local LLMs (Ollama), and fires intelligent in-app alerts using Supabase Realtime. | Python |
+| [mcp-server-template](https://github.com/qmmughal/mcp-server-template) | Enterprise-grade TypeScript template for Model Context Protocol MCP servers with esbuild, zod, vitest, and pino. | TypeScript |
+| [media-qa-bot](https://github.com/qmmughal/media-qa-bot) | A read-only reconciliation service that detects human setup errors by comparing Asana (Source of Truth) against live campaign settings in Google Ads and Meta. | TypeScript |
+| [smart-slm-router](https://github.com/qmmughal/smart-slm-router) | Production-grade, zero-dependency-bloat Smart LLM Router & Fallback Proxy compatible with OpenAI API specification. | Python |
+| [sql-recyclebin](https://github.com/qmmughal/sql-recyclebin) | A recycle bin for SQL Server — undo DELETE/UPDATE with one command | TSQL |
+| [tarigrisurgical-mcp-server](https://github.com/qmmughal/tarigrisurgical-mcp-server) | MCP server for the Tarigri Surgical Instruments (tarigrisurgical.com) wholesale catalog | TypeScript |
+| [texttovideo](https://github.com/qmmughal/texttovideo) | Frame: local AI video studio. Idea or photos → narrated, captioned videos for Shorts/Reels/YouTube. English & Urdu voices, word-synced captions, CPU image generation. Ollama, OpenVINO, FFmpeg. No cloud, no GPU required. | Python |
+| [titan-email-mcp](https://github.com/qmmughal/titan-email-mcp) | MCP server connecting Claude (or any MCP client) to a Titan Email mailbox over IMAP/SMTP — including Titan mailboxes resold through GoDaddy. | TypeScript |
+| [upgradepilot-core](https://github.com/qmmughal/upgradepilot-core) | AI-powered software modernization platform that automatically upgrades .NET, ASP.NET Zero, and ABP Framework applications while preserving customizations. Open-source multi-agent pipeline (Roslyn AST analysis, semantic merge, MCP tools). | C# |
 
 ---
 
