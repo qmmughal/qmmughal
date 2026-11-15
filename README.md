@@ -243,41 +243,6 @@ Trigger-based capture with rows stored as JSON, so schema changes never break th
 
 ---
 
-### All public repositories
-
-Every public repository on this account, A–Z. Descriptions come from each repository.
-
-| Repository | What it is | Language |
-| --- | --- | --- |
-| [AgentWire](https://github.com/qmmughal/AgentWire) | OpenTelemetry + Wireshark + Cloudflare for AI Agents. Monitor, inspect, secure, replay, and optimize all traffic between Users, AI Agents, LLMs, and MCP Servers. | C# |
-| [ai-system-design-primer](https://github.com/qmmughal/ai-system-design-primer) | Learn how to design production AI systems. Prep for the AI system design interview. | Python |
-| [aspnetboilerplate](https://github.com/qmmughal/aspnetboilerplate) | Fork of [aspnetboilerplate/aspnetboilerplate](https://github.com/aspnetboilerplate/aspnetboilerplate). ASP.NET Boilerplate is a general purpose web application framework specially designed for new modern web applications. It uses already familiar tools and implements best practices. | C# |
-| [aspnetzero-blazor-telerik.skill](https://github.com/qmmughal/aspnetzero-blazor-telerik.skill) | Claude Code Agent Skill for building & reviewing Blazor UI (Telerik) inside ASP.NET Zero / ABP solutions on .NET 10+ | C# |
-| [blazor-crud-standards.skill](https://github.com/qmmughal/blazor-crud-standards.skill) | Claude Code skill that scaffolds and reviews Blazor CRUD interfaces (Blazor Web App, Server, WebAssembly, Hybrid) following Microsoft's official architecture and component patterns. | — |
-| [blazor-into-asp-net-core](https://github.com/qmmughal/blazor-into-asp-net-core) | A comprehensive guide and boilerplate to seamlessly integrate Blazor Server UI into existing ASP.NET Core applications. | C# |
-| [blazor-pdf-generator](https://github.com/qmmughal/blazor-pdf-generator) | A Blazor Server and WebAssembly application designed to generate PDFs using PdfSharp and MigraDoc libraries. It demonstrates how to integrate these libraries to create dynamic PDFs with rich styling. | HTML |
-| [car-maintenance](https://github.com/qmmughal/car-maintenance) | A cross-platform mobile app built with .NET MAUI for iPhone and Android to efficiently manage car maintenance activities, track oil changes, and monitor service schedules. | C# |
-| [ckeditor5-blazor](https://github.com/qmmughal/ckeditor5-blazor) | A ready-to-use integration of CKEditor 5 with Blazor Server and WebAssembly. Quickly add a powerful WYSIWYG rich text editor to your Blazor applications. | JavaScript |
-| [costwire](https://github.com/qmmughal/costwire) | Self-hosted LLM usage & cost dashboard. One Docker container. Drop-in OpenAI-compatible proxy for OpenAI, Anthropic and Ollama. | TypeScript |
-| [dotnet-agent-framework](https://github.com/qmmughal/dotnet-agent-framework) | A lightweight, enterprise-ready multi-agent orchestration framework for the .NET ecosystem. Build autonomous AI agents, equip them with tools, and orchestrate complex RAG workflows in C#. | C# |
-| [egressveil](https://github.com/qmmughal/egressveil) | The local privacy gateway for AI coding agents. Local-first gateway that detects and prevents sensitive data from leaving via supported AI coding agent API connections. | Python |
-| [enterprise-starter-kit](https://github.com/qmmughal/enterprise-starter-kit) | .NET 8 Enterprise Starter Kit — Clean Architecture + CQRS (MediatR) + Transactional Outbox + ABP Framework + PostgreSQL + Redis | C# |
-| [enterprise-starter-kit-v2](https://github.com/qmmughal/enterprise-starter-kit-v2) | Production-grade .NET 10 Enterprise Starter Kit built with Clean Architecture, CQRS, MediatR, and ABP Framework 10.4. | C# |
-| [filestack-blazor](https://github.com/qmmughal/filestack-blazor) | Integrate Filestack file uploading seamlessly into Blazor applications. Features policy & signature generation, basic authentication, and secure file uploads. | HTML |
-| [iisguard](https://github.com/qmmughal/iisguard) | Free MIT-licensed web-server defense toolkit: audit, detect, block, fix, share rules (IIS, nginx, Apache, PHP) | Python |
-| [internet-monitor](https://github.com/qmmughal/internet-monitor) | 📡 Open-source, local-first internet monitor: any connection (Wi-Fi, Ethernet, VPN), per-app data usage, connectivity diagnostics, Wi-Fi details, history & alerts — CLI + dashboard | Python |
-| [langchain-supabase-ingestor](https://github.com/qmmughal/langchain-supabase-ingestor) | A production-grade system that ingests data from REST APIs, processes it with LangChain and local LLMs (Ollama), and fires intelligent in-app alerts using Supabase Realtime. | Python |
-| [mcp-server-template](https://github.com/qmmughal/mcp-server-template) | Enterprise-grade TypeScript template for Model Context Protocol MCP servers with esbuild, zod, vitest, and pino. | TypeScript |
-| [media-qa-bot](https://github.com/qmmughal/media-qa-bot) | A read-only reconciliation service that detects human setup errors by comparing Asana (Source of Truth) against live campaign settings in Google Ads and Meta. | TypeScript |
-| [smart-slm-router](https://github.com/qmmughal/smart-slm-router) | Production-grade, zero-dependency-bloat Smart LLM Router & Fallback Proxy compatible with OpenAI API specification. | Python |
-| [sql-recyclebin](https://github.com/qmmughal/sql-recyclebin) | A recycle bin for SQL Server — undo DELETE/UPDATE with one command | TSQL |
-| [tarigrisurgical-mcp-server](https://github.com/qmmughal/tarigrisurgical-mcp-server) | MCP server for the Tarigri Surgical Instruments (tarigrisurgical.com) wholesale catalog | TypeScript |
-| [texttovideo](https://github.com/qmmughal/texttovideo) | Frame: local AI video studio. Idea or photos → narrated, captioned videos for Shorts/Reels/YouTube. English & Urdu voices, word-synced captions, CPU image generation. Ollama, OpenVINO, FFmpeg. No cloud, no GPU required. | Python |
-| [titan-email-mcp](https://github.com/qmmughal/titan-email-mcp) | MCP server connecting Claude (or any MCP client) to a Titan Email mailbox over IMAP/SMTP — including Titan mailboxes resold through GoDaddy. | TypeScript |
-| [upgradepilot-core](https://github.com/qmmughal/upgradepilot-core) | AI-powered software modernization platform that automatically upgrades .NET, ASP.NET Zero, and ABP Framework applications while preserving customizations. Open-source multi-agent pipeline (Roslyn AST analysis, semantic merge, MCP tools). | C# |
-
----
-
 ### GitHub Stats
 
 <a href="https://github.com/qmmughal">
