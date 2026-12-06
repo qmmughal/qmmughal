@@ -1,281 +1,240 @@
-# Hi, I'm Qaiser Mehmood
+<div align="center">
 
-### Architect of AI-Native & Enterprise Software
+# Qaiser Mehmood
 
-**Building AI agents, LLM infrastructure, and scalable .NET systems**  
-*Open-source when it helps the community; honest about maturity*
+### Principal AI & Enterprise .NET Architect · Published Author · Founder of 92 Logics
 
-[![GitHub followers](https://img.shields.io/github/followers/qmmughal?style=for-the-badge&logo=github&color=0d1117)](https://github.com/qmmughal?tab=followers)
-[![Website](https://img.shields.io/badge/Website-qaisermehmood.info-0A66C2?style=for-the-badge)](http://www.qaisermehmood.info)
+**21+ years architecting mission-critical enterprise systems for teams like Walmart, The New York Times, and Moore Belgium. Today I build production Agentic AI, MCP servers, LLM security gateways, and automated .NET 10 modernization pipelines.**
 
----
+*Build things that matter. Open source what you can. Label maturity honestly.*
 
-### Tech Stack
+<br />
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+[![Book Consultation](https://img.shields.io/badge/Book_Consultation-1%3A1_Session_%28First_15m_Free%29-10B981?style=for-the-badge&logo=codementor&logoColor=white)](https://www.codementor.io/@qaisermughal)
+[![Hire Me on Upwork](https://img.shields.io/badge/Hire_Me-Upwork_100%25_JSS-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~018378ac4612fbc3d6)
+[![Hire a Team](https://img.shields.io/badge/Hire_a_Team-92_Logics_%2848h_Kickoff%29-4F46E5?style=for-the-badge&logo=rocket&logoColor=white)](https://www.92logics.com/contact-us/)
+[![Website](https://img.shields.io/badge/Website-qaisermehmood.info-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.qaisermehmood.info)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge)](https://pk.linkedin.com/in/qaisermehmood)
 
----
+<br />
 
-### Focus areas
+![21+ Years Enterprise Architecture](https://img.shields.io/badge/21%2B_Years-Enterprise_Architecture-1E293B?style=flat-square)
+![Upwork 100% JSS | 56+ Projects](https://img.shields.io/badge/Upwork-100%25_JSS_%7C_56%2B_Projects-14A800?style=flat-square)
+![Codementor 5.0★ Mentor](https://img.shields.io/badge/Codementor-5.0%E2%98%85_Mentor-003648?style=flat-square)
+![Author 6+ AI & .NET Books](https://img.shields.io/badge/Author-6%2B_AI_%26_.NET_Books-7C3AED?style=flat-square)
+![Available for Hire](https://img.shields.io/badge/Status-Available_for_Hire-brightgreen?style=flat-square)
+[![GitHub followers](https://img.shields.io/github/followers/qmmughal?style=flat-square&logo=github&color=0d1117)](https://github.com/qmmughal?tab=followers)
 
-`#ai-agents` `#llmops` `#mcp` `#claude-code` `#rag` `#ai-security` `#generative-ai` `#local-first` `#dotnet` `#blazor` `#open-source`
+</div>
 
 ---
 
-## Featured projects
+## 💼 Hire Me & Book a Consultation
 
-**Jump to:** [AI agents & automation](#ai-agents--automation) · [LLM infrastructure & observability](#llm-infrastructure--observability) · [MCP servers & Claude Code skills](#mcp-servers--claude-code-skills) · [Security & privacy](#security--privacy) · [Generative AI](#generative-ai) · [Enterprise .NET & Blazor](#enterprise-net--blazor) · [Databases](#databases) · [Apps & utilities](#apps--utilities) · [Books & learning](#books--learning)
+| Engagement Path | Best For | Action |
+| :--- | :--- | :--- |
+| **⚡ 1:1 Architecture & Live Debugging Consultation** | Stuck on AI agents, MCP servers, RAG evals, Claude Code workflows, or Blazor/.NET performance? Hands-on root-cause session *(first 15 mins free on Codementor)*. | **[Book a Consultation →](https://www.codementor.io/@qaisermughal)** |
+| **🎯 Principal Architect / Direct Contract** | Production Agentic AI systems, LLM security/observability gateways, ASP.NET Zero / ABP / .NET 10 upgrades, and Claude Code review workflows *(100% Upwork JSS · 56+ Top-Rated projects)*. | **[Hire on Upwork →](https://www.upwork.com/freelancers/~018378ac4612fbc3d6)** · **[Direct Inquiry →](https://www.qaisermehmood.info)** |
+| **🚀 Dedicated Enterprise .NET & AI Squad** | Modernization & embedded senior .NET / Python / AI engineers via **92 Logics** (27 engineers · first commit in 48 hours · Jira/Slack transparency · EU/AU/US overlap). | **[Schedule Scoping Call →](https://www.92logics.com/contact-us/)** |
+
+> **Anthropic Certified (2026):** Building with Claude API · Model Context Protocol · Agent Skills · Sub-Agents · **Shipped Software:** [CASE-STUDIES.md](CASE-STUDIES.md)
 
 ---
 
-### AI agents & automation
+## 🧭 Public Repository Directory (28 Repos by Trending Category)
 
-#### [UpgradePilot](https://github.com/qmmughal/upgradepilot-core) — *AI-powered upgrade pipeline for .NET, React & Next.js*
-> 20-agent pipeline that upgrades ASP.NET Zero / ABP Framework / .NET, React, and Next.js apps — including mixed .NET+frontend repos — without silently overwriting customizations
+<div align="center">
 
-**Status: 19/20 agents implemented, 179 tests passing.** Every agent is real, not an LLM-prompt wrapper: actual `dotnet build`/`dotnet test`/`dotnet ef`/`npm install`/`npm run build` invocations, real `git`/`gh` operations, real Roslyn AST diff/merge, real `react-codemod`/`@next/codemod` transforms (verified against the real transform names, not guessed), real NuGet/npm outdated-package and vulnerability scans. Open-core — this repo is Apache-2.0; the hosted multi-tenant product is closed-source.
+[🤖 Agentic AI & Modernization](#agentic-ai) · [📡 LLMOps, Observability & FinOps](#llmops) · [🔌 MCP Servers & Claude Code Skills](#mcp-skills) · [🛡️ AI Security & Cyber Defense](#ai-security) · [🏢 Enterprise .NET 10, Blazor & SQL](#enterprise-dotnet) · [🧰 Local-First Ops & Apps](#local-first-apps) · [📚 Books & System Design](#books) · [🏷️ Top-Talent Search Tags](#talent-tags)
+
+</div>
+
+<a id="agentic-ai"></a>
+### 🤖 Agentic AI & Autonomous Modernization
+
+| Repository | What It Solves | Proof & Links | Stack |
+| :--- | :--- | :--- | :--- |
+| **[upgradepilot-core](https://github.com/qmmughal/upgradepilot-core)** | 20-agent Roslyn AST & codemod upgrade pipeline for ASP.NET Zero, ABP, .NET, React & Next.js without silently overwriting custom code | `19/20 agents · 179 tests · Apache-2.0` · [Website](https://upgradepilot.ai/) | `C#` `.NET 10` `Roslyn` `React` `Next.js` `MCP` |
+| **[dotnet-agent-framework](https://github.com/qmmughal/dotnet-agent-framework)** | Lightweight, idiomatic C# multi-agent orchestration, tool calling & RAG workflows (OpenAI, Semantic Kernel, Ollama) | `12★ · 2 forks · MIT · NuGet-ready` | `C#` `.NET 8/9` `RAG` `Semantic Kernel` |
+| **[legacy-dotnet-modernization-ai](https://github.com/qmmughal/legacy-dotnet-modernization-ai)** | End-to-end blueprint migrating .NET Framework 4.8 (Web Forms/WCF/EF6) → .NET 10 Blazor + CoreWCF + YARP strangler-fig using AI agent contracts | `614 golden-master tests · BenchmarkDotNet · MIT` · [Book](https://mughalicious404.gumroad.com/l/modernizing-legacy-dotnet) | `C#` `.NET 10` `Blazor` `CoreWCF` `YARP` |
+
+<details>
+<summary><strong>Deep Dive: UpgradePilot — Architecture & Honest Maturity</strong></summary>
+
+**Status:** 19/20 agents implemented, 179 tests passing. Every agent runs real toolchains (`dotnet build` / `dotnet test` / `dotnet ef` / `npm install` / `npm run build`), real `git` / `gh` operations, real Roslyn AST diff/merge, verified `react-codemod` / `@next/codemod` transforms, and NuGet/npm vulnerability scans. Open-core — this repo is Apache-2.0; the hosted multi-tenant product is closed-source.
 
 | Pain | Direction |
-| --- | --- |
+| :--- | :--- |
 | Manual framework upgrades take weeks and risk breaking custom code | Roslyn-based semantic three-way merge: auto-propagates safe template changes, flags everything else as an explicit conflict |
 | AI code tools that rewrite everything and hope | Every agent returns a confidence score and citations — nothing overwrites without evidence |
 | Mixed .NET + React/Next.js repos need coordinated upgrades, not two disconnected runs | Backend upgrades and validates first, then the frontend runs through the same real pipeline |
 | No visibility into what an upgrade actually changed | Real build/test/security validation, then a generated PR with the full upgrade report |
 
-[Website](https://upgradepilot.ai/) · [Source](https://github.com/qmmughal/upgradepilot-core)
-
-`C#` `.NET 10` `React` `Next.js` `Roslyn` `MCP` `ASP.NET Zero` `ABP Framework` `#ai-agents` `#multi-agent` `#code-modernization` `#dotnet` `#devtools`
+</details>
 
 ---
 
-#### [dotnet-agent-framework](https://github.com/qmmughal/dotnet-agent-framework) — *Multi-agent orchestration for .NET*
-> Lightweight agents, tools, and sequential workflows in idiomatic C#
+<a id="llmops"></a>
+### 📡 LLMOps, Observability & AI FinOps
 
-`C#` `.NET` `RAG` `LLM` `#ai-agents` `#multi-agent` `#rag` `#dotnet` `#semantic-kernel`
+| Repository | What It Solves | Proof & Links | Stack |
+| :--- | :--- | :--- | :--- |
+| **[AgentWire](https://github.com/qmmughal/AgentWire)** | OpenTelemetry + Wireshark + Cloudflare for AI Agents, LLMs & MCP: trace ingest, replay engine, prompt-injection & Luhn PII scanner, JWT RBAC, OIDC + SAML 2.0 SSO, audit logs & cost analytics | `6★ · 3 forks · 57 tests · 100% FOSS Apache-2.0` | `C#` `.NET 10` `ASP.NET Core` `OIDC` `SAML2` |
+| **[costwire](https://github.com/qmmughal/costwire)** | One-container, drop-in OpenAI-compatible proxy for OpenAI, Anthropic & Ollama showing real-time AI spend (sibling to AgentWire) | `16 tests · 100% Free · Apache-2.0` | `TypeScript` `Node.js` `Docker` |
+| **[smart-slm-router](https://github.com/qmmughal/smart-slm-router)** | Sub-15ms local prompt complexity classifier & fallback proxy routing simple queries to SLMs (Ollama/mini) and escalating complex prompts to frontier models — cutting API spend up to 80% | `SSE streaming · /metrics · MIT` | `Python` `FastAPI` `OpenAI` `Ollama` |
+| **[langchain-supabase-ingestor](https://github.com/qmmughal/langchain-supabase-ingestor)** | Privacy-first RAG ingestion: REST → LangChain + local Ollama → Supabase `pgvector` & Realtime alerts with Next.js dashboard | `2★ · Docker Compose · MIT` | `Python` `LangChain` `Supabase` `pgvector` `Ollama` `Next.js` |
 
----
+<details>
+<summary><strong>Deep Dive: AgentWire — Live Capabilities & Honest Caveats</strong></summary>
 
-### LLM infrastructure & observability
+**Status:** 100% Free & Open Source (Apache-2.0), 57 automated tests. Working ASP.NET Core API (SQLite/EF Core, real migrations) with trace ingestion, regex + Luhn security scanner, live replay against any OpenAI-compatible provider, JWT-claims RBAC, and real OIDC + SAML 2.0 SSO.  
+**Honest caveat:** SAML is verified via hand-signed test assertions against a local fake IdP (not a live Okta/Entra/Keycloak tenant); one self-hosted instance currently supports one organization + one upstream IdP; distributed ClickHouse/PostgreSQL/Redis scale-out remains on the [roadmap](https://github.com/qmmughal/AgentWire/blob/main/docs/roadmap.md).
 
-#### [AgentWire](https://github.com/qmmughal/AgentWire) — *AI Observability & Security Gateway*
-> OpenTelemetry + Wireshark + Cloudflare for AI Agents, LLMs, and MCP servers
-
-**Status: 100% Free & Open Source (Apache 2.0), 57 automated tests.** A working ASP.NET Core API (SQLite/EF Core, real migrations) does trace ingestion, a rule-based security scanner (prompt injection + Luhn-checked PII), a replay engine against any OpenAI-compatible provider, JWT-claims RBAC, and real SSO — both OIDC and SAML 2.0, not stubs. Honest caveat: SAML is verified via a hand-signed test assertion against a locally-generated fake IdP, not a live Okta/Entra/Keycloak tenant, and one self-hosted instance supports a single organization + a single upstream IdP for now. The distributed ClickHouse/PostgreSQL/Redis architecture is still [roadmap](https://github.com/qmmughal/AgentWire/blob/main/docs/roadmap.md), not built. No open-core split planned.
-
-| Pain | AgentWire | Status |
-|---|---|---|
+| Pain | AgentWire Capability | Status |
+| :--- | :--- | :--- |
 | 💸 Unattributed LLM spend | **Cost Intelligence** — cost rollups by model | ✅ live |
 | 🌫️ Opaque agent traces | **Packet Inspector** — trace ingest, packet list & replay | ✅ live |
 | 🔓 Prompt injection & PII leaks | **Security Scanner** — regex + Luhn-checked PII, inline on ingest/replay | ✅ live |
 | 🏢 Multi-tenant compliance | **Governance** — RBAC, SSO (OIDC + SAML), immutable audit log | ✅ live |
 
-`C#` `.NET 10` `ASP.NET Core` `SQLite` `SAML2` `OIDC` `#llmops` `#ai-observability` `#ai-security` `#mcp` `#open-source`
+</details>
 
 ---
 
-#### [CostWire](https://github.com/qmmughal/costwire) — *Self-hosted LLM usage & cost dashboard*
-> One container, one URL change: a drop-in OpenAI-compatible proxy for OpenAI, Anthropic and Ollama that shows what your AI features actually cost
+<a id="mcp-skills"></a>
+### 🔌 Model Context Protocol (MCP) & Claude Code Skills
 
-**Status: Apache-2.0, 100% free (no paid tier), 16 tests covering pricing, storage, the AgentWire contract and an end-to-end proxy run.** Sibling project to AgentWire: CostWire meters the spend, AgentWire inspects the traffic.
+| Repository | What It Solves | Proof & Links | Stack |
+| :--- | :--- | :--- | :--- |
+| **[titan-email-mcp](https://github.com/qmmughal/titan-email-mcp)** | Connects Claude & MCP clients to Titan Email (incl. GoDaddy-resold mailboxes) over IMAP/SMTP with 10 tools, `test_connection` diagnostics & `TITAN_ALLOW_SEND` safety gate | `v1.0.5 · npm & Official MCP Registry · MIT` · [npm](https://www.npmjs.com/package/titan-email-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.qmmughal/titan-email-mcp) · [Smithery](https://smithery.ai/servers/qmmughal/titan-email-mcp) | `TypeScript` `MCP` `Node.js` `IMAP/SMTP` |
+| **[tarigrisurgical-mcp-server](https://github.com/qmmughal/tarigrisurgical-mcp-server)** | B2B wholesale catalog MCP server letting Claude search surgical instruments, price quantities & draft inquiries over stdio/HTTP | `24 protocol tests · MCP Inspector verified · MIT` · [Live Endpoint](https://tarigri-surgical-mcp-server.vercel.app) | `TypeScript` `MCP` `Vercel` |
+| **[mcp-server-template](https://github.com/qmmughal/mcp-server-template)** | Enterprise-grade TypeScript starter for production MCP servers with Zod validation, Vitest, esbuild & Pino structured logs | `4★ · 1 fork · MIT` | `TypeScript` `MCP` `Zod` `Vitest` `Pino` |
+| **[aspnetzero-blazor-telerik.skill](https://github.com/qmmughal/aspnetzero-blazor-telerik.skill)** | Claude Code Agent Skill for grafting & reviewing Blazor + Telerik UI into ASP.NET Zero / ABP (.NET 10+, circuit DI, UoW, Metronic seams) | `2★ · MIT` | `Claude Code` `C#` `Blazor` `Telerik` `ABP` |
+| **[blazor-crud-standards.skill](https://github.com/qmmughal/blazor-crud-standards.skill)** | Claude Code Agent Skill scaffolding & reviewing Blazor CRUD interfaces (Web App, Server, WASM, Hybrid) against official Microsoft patterns | `2★ · MIT` | `Claude Code` `Blazor` `.NET` `EF Core` |
 
-[Source](https://github.com/qmmughal/costwire)
+<details>
+<summary><strong>Deep Dive: Titan Email MCP — Registry Listing & GoDaddy End-to-End Verification</strong></summary>
 
-`TypeScript` `Node.js` `Docker` `#llmops` `#llm-costs` `#openai` `#anthropic` `#ollama` `#self-hosted`
-
----
-
-#### [smart-slm-router](https://github.com/qmmughal/smart-slm-router) — *Smart SLM Router & Fallback Proxy*
-> Sub-15ms local classifier & cost-optimizing fallback proxy compatible with OpenAI API
-
-Evaluates prompt complexity locally, routes simple queries to SLMs (Ollama/gpt-4o-mini), and automatically escalates complex tasks or errors to Tier-1 models (GPT-4o/Claude 3.5). Reduces API spend by up to 80%.
-
-`Python` `FastAPI` `OpenAI` `Ollama` `#llm-router` `#llmops` `#slm` `#cost-optimization`
-
----
-
-#### [langchain-supabase-ingestor](https://github.com/qmmughal/langchain-supabase-ingestor) — *Privacy-first RAG ingestion*
-> REST → LangChain + local Ollama → Supabase Realtime alerts
-
-Production-oriented pipeline with migrations, docker-compose, and a Next.js dashboard.
-
-`Python` `LangChain` `Supabase` `Ollama` `pgvector` `Next.js` `#rag` `#langchain` `#vector-database` `#local-llm`
-
----
-
-### MCP servers & Claude Code skills
-
-#### [Titan Email MCP](https://github.com/qmmughal/titan-email-mcp) — *Connect Claude to a Titan Email mailbox over IMAP/SMTP*
-> Published on npm and the official MCP Registry — `npx titan-email-mcp` and any MCP client can read, search, triage, and send mail
-
-**Status: published on npm, listed on the official MCP Registry, MIT licensed, CI-tested on Node 18/20/22.** Titan Email has no public REST API, so this talks to its standard IMAP/SMTP endpoints directly. Ten focused tools — list/search/read/send/reply/draft/move/flag, plus a `test_connection` diagnostic for setup. Every tool registers unconditionally (no live credentials needed just to introspect capabilities), so directory crawlers can list the full surface. Built-in provider presets mean a Titan mailbox bought **through GoDaddy** (different hostnames under the hood) works with one env var and a ready-to-paste config block — tested end-to-end against a live GoDaddy-hosted mailbox. Sending is gated behind `TITAN_ALLOW_SEND` so you can run read-only until you trust it.
-
-[npm](https://www.npmjs.com/package/titan-email-mcp) · [Source](https://github.com/qmmughal/titan-email-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.qmmughal/titan-email-mcp) · [Smithery](https://smithery.ai/servers/qmmughal/titan-email-mcp)
+Titan Email has no public REST API, so `titan-email-mcp` (`npx titan-email-mcp`) speaks directly to IMAP/SMTP endpoints across 10 focused tools (list/search/read/send/reply/draft/move/flag + `test_connection`). Every tool registers unconditionally so directory crawlers can introspect capabilities without credentials. Built-in provider presets allow GoDaddy-resold Titan mailboxes to work with a single env var — tested end-to-end against a live GoDaddy-hosted mailbox, with sending safely gated behind `TITAN_ALLOW_SEND`.
 
 [![Titan Email MCP server](https://mcprush.com/badge/titan-email-mcp/card.svg)](https://mcprush.com/to/titan-email-mcp?ref=badge)
 
-`TypeScript` `MCP` `IMAP` `SMTP` `Node.js` `#mcp-server` `#model-context-protocol` `#claude` `#email` `#godaddy`
+</details>
 
 ---
 
-#### [Tarigri Surgical MCP Server](https://github.com/qmmughal/tarigrisurgical-mcp-server) — *A wholesale catalog over MCP*
-> Lets Claude and other MCP clients search the Tarigri Surgical Instruments catalog, price quantities and draft inquiries
+<a id="ai-security"></a>
+### 🛡️ AI Security, Privacy & Cyber Defense
 
-**Status: MIT licensed, 24 tests including protocol-level tests through a real MCP client; verified with the official MCP Inspector over stdio and HTTP; hosted on Vercel.** Not published to npm yet; run it locally with `node` until then.
+| Repository | What It Solves | Proof & Links | Stack |
+| :--- | :--- | :--- | :--- |
+| **[egressveil](https://github.com/qmmughal/egressveil)** | Local-first privacy & DLP gateway for AI coding agents (Claude Code, Aider, OpenAI/Anthropic SDKs): blocks or redacts secrets, PII & internal hostnames before traffic leaves `localhost` (`egressveil run -- claude`) | `v0.7.0 on PyPI · 318+ tests · OpenSSF Scorecard · MIT` · [PyPI](https://pypi.org/project/egressveil/) · [Security Design](https://github.com/qmmughal/egressveil/blob/main/docs/security-design.md) | `Python` `aiohttp` `DLP` `Claude Code` |
+| **[secure-by-default-dotnet-agents](https://github.com/qmmughal/secure-by-default-dotnet-agents)** | Chapter-by-chapter defense suite for .NET 10 AI agents & MCP servers: quarantine, taint-tracked memory, audience-checked JWTs & step-up scopes, 14-attack red-team release gate & CycloneDX/SPDX SBOMs | `231 tests · 14-attack red-team corpus · MIT` *(Book companion)* | `C#` `.NET 10` `MCP` `Blazor` `SBOM` |
+| **[iisguard](https://github.com/qmmughal/iisguard)** | Stdlib-only Python web-server defense toolkit: audit, detect password spraying/scanners, block & share WAF rules across IIS, nginx, Apache & PHP (dry-run by default) | `Zero external deps · CISA KEV aware · MIT` | `Python` `IIS` `nginx` `Apache` `WAF` |
 
-[Hosted endpoint](https://tarigri-surgical-mcp-server.vercel.app) · [Source](https://github.com/qmmughal/tarigrisurgical-mcp-server)
+<details>
+<summary><strong>Deep Dive: EgressVeil — Verification & Security Boundaries</strong></summary>
 
-`TypeScript` `MCP` `Vercel` `#mcp-server` `#model-context-protocol` `#claude` `#b2b`
+`pipx install egressveil` ships a loopback-only gateway for the Anthropic Messages API and OpenAI-compatible APIs with policy packs, digest-based allowlists, fail-closed inspection, CI across Python 3.11–3.14 (Windows/Linux/macOS), and signed release provenance. Verified against live APIs (with dummy keys) using Claude Code, Aider, and official OpenAI/Anthropic SDKs.  
+**Honest caveats:** detection is heuristic; it inspects only API traffic routed through the gateway (not shell, web, or MCP traffic); Cursor cannot be protected locally because it sends model requests from its own servers; OpenClaw setup is documented but not yet verified end-to-end.
 
----
-
-#### [mcp-server-template](https://github.com/qmmughal/mcp-server-template) — *Enterprise MCP server starter*
-> TypeScript template with Zod, Vitest, esbuild, and Pino
-
-`TypeScript` `MCP` `Node.js` `#model-context-protocol` `#mcp-server` `#template`
-
----
-
-#### [aspnetzero-blazor-telerik.skill](https://github.com/qmmughal/aspnetzero-blazor-telerik.skill) — *ANZ / ABP + Telerik Blazor*
-> Agent skill for grafting Blazor + Telerik into ASP.NET Zero (circuit DI, UoW, Metronic seams)
-
-`C#` `Blazor` `Telerik` `ABP Framework` `#claude-code` `#agent-skills` `#blazor` `#aspnetzero`
+</details>
 
 ---
 
-#### [blazor-crud-standards.skill](https://github.com/qmmughal/blazor-crud-standards.skill) — *Blazor CRUD standards*
-> Scaffold/review CRUD against Microsoft Blazor patterns (any hosting model)
+<a id="enterprise-dotnet"></a>
+### 🏢 Enterprise .NET 10, Blazor & SQL Server Resilience
 
-`Blazor` `.NET` `#claude-code` `#agent-skills` `#blazor` `#crud`
-
----
-
-### Security & privacy
-
-#### [EgressVeil](https://github.com/qmmughal/egressveil) — *The local privacy gateway for AI coding agents*
-> Stops secrets, tokens, personal data and internal hostnames from leaving your machine in Claude Code and Aider API traffic: blocked or redacted locally, before the request is sent
-
-**Status: beta, v0.5.0 on PyPI (`pipx install egressveil`), MIT licensed, 318 tests, CI on Python 3.11–3.14 across Windows, Linux and macOS, signed release provenance.** A loopback-only gateway for the Anthropic Messages API and OpenAI-compatible APIs. It inspects every string in each request, applies policy packs and digest-based allowlists, and fails closed on anything it can't inspect. `egressveil run -- claude` sets everything up. Verified against the live APIs (with dummy keys) using Claude Code 2.1.325, Aider 0.86.2 and the official OpenAI and Anthropic SDKs. Honest caveats: detection is heuristic; it only sees API traffic routed through it (not shell, web or MCP traffic); Cursor can't be protected because it sends model requests from its own servers; the OpenClaw setup is documented but not yet verified end to end.
-
-[PyPI](https://pypi.org/project/egressveil/) · [Source](https://github.com/qmmughal/egressveil) · [Security design](https://github.com/qmmughal/egressveil/blob/main/docs/security-design.md)
-
-`Python` `aiohttp` `Claude Code` `Aider` `#ai-security` `#llm-security` `#claude-code` `#dlp` `#secrets-detection` `#privacy`
+| Repository | What It Solves | Proof & Links | Stack |
+| :--- | :--- | :--- | :--- |
+| **[enterprise-starter-kit-v2](https://github.com/qmmughal/enterprise-starter-kit-v2)** | Preferred .NET 10 production starter: Clean Architecture, CQRS, MediatR, Transactional Outbox, ABP Framework 10.4 & Docker | `4★ · 1 fork · MIT` | `C#` `.NET 10` `ABP` `MediatR` `Docker` |
+| **[enterprise-starter-kit](https://github.com/qmmughal/enterprise-starter-kit)** | .NET 8 LTS track with the same Clean Architecture, CQRS, Outbox, PostgreSQL & Redis patterns for LTS teams | `4★ · MIT` | `C#` `.NET 8` `ABP` `PostgreSQL` `Redis` |
+| **[sql-recyclebin](https://github.com/qmmughal/sql-recyclebin)** | Recycle bin for SQL Server: undo accidental `DELETE`/`UPDATE` in one command with no restore & zero downtime (JSON trigger capture + 13 PowerShell cmdlets) | `SQL Server 2017+ · Source-available` · [Site & Pricing](https://sqlrecyclebin.com) · [PowerShell Gallery](https://www.powershellgallery.com/packages/SqlRecycleBin) | `T-SQL` `SQL Server` `PowerShell` |
+| **[ckeditor5-blazor](https://github.com/qmmughal/ckeditor5-blazor)** | Ready-to-use CKEditor 5 WYSIWYG editor + custom upload adapter for Blazor Server & WebAssembly | `19★ · 3 forks · MIT` *(most-starred)* | `Blazor` `CKEditor5` `JavaScript` |
+| **[blazor-into-asp-net-core](https://github.com/qmmughal/blazor-into-asp-net-core)** | Guide & boilerplate for embedding Blazor Server UI incrementally into existing ASP.NET Core / MVC apps | `5★ · 1 fork · MIT` | `C#` `ASP.NET Core` `Blazor` |
+| **[filestack-blazor](https://github.com/qmmughal/filestack-blazor)** | Secure Filestack file uploads for Blazor with policy/signature generation and auth | `5★ · 1 fork · MIT` | `Blazor` `C#` `JavaScript` |
+| **[blazor-pdf-generator](https://github.com/qmmughal/blazor-pdf-generator)** | Dynamic styled PDF generation in Blazor Server & WASM via PdfSharp & MigraDoc | `4★ · 2 forks · MIT` | `Blazor` `C#` `PdfSharp` `MigraDoc` |
 
 ---
 
-#### [iisguard](https://github.com/qmmughal/iisguard) — *Web-server defense toolkit*
-> Audit, detect, block, fix and share rules for IIS, nginx, Apache and PHP hosts
+<a id="local-first-apps"></a>
+### 🧰 Local-First Network Ops, Automation & Mobile
 
-**Status: 0.x (pre-1.0), MIT licensed, standard-library-only Python 3.11+ core.** Read-only and dry-run by default: file changes need `--apply` and firewall changes need `--live`. No telemetry; it only goes online for checks you run explicitly. Install from a clone (`pip install .`); a PyPI release is planned.
+| Repository | What It Solves | Proof & Links | Stack |
+| :--- | :--- | :--- | :--- |
+| **[internet-monitor](https://github.com/qmmughal/internet-monitor)** | Local-first network monitor & home-network security scanner: per-app bandwidth, Wi-Fi analyzer, device discovery, open-port/UPnP audits, ISP outage black box, Prometheus & Home Assistant/MQTT | `v2.0.0 · 3★ · 2 forks · MIT` · [Website](https://qmmughal.github.io/internet-monitor/) · [Live Demo](https://qmmughal.github.io/internet-monitor/demo/) | `Python` `JavaScript` `WinRT` `Prometheus` `MQTT` |
+| **[media-qa-bot](https://github.com/qmmughal/media-qa-bot)** | Read-only AdTech reconciliation bot comparing Asana (source of truth) against Google Ads & Meta to catch budget/date errors before spend leaks | `2★ · MIT` | `TypeScript` `Asana` `Google Ads` `Meta` |
+| **[car-maintenance](https://github.com/qmmughal/car-maintenance)** | Cross-platform native .NET MAUI iOS/Android reference app for tracking oil changes and service schedules | `3★ · MIT` | `C#` `.NET MAUI` `iOS` `Android` |
 
-[Source](https://github.com/qmmughal/iisguard)
+<details>
+<summary><strong>Deep Dive: Internet Monitor v2.0.0 — Evidence-Tagged Telemetry & OS Maturity</strong></summary>
 
-`Python` `IIS` `nginx` `Apache` `PHP` `#web-security` `#waf` `#blue-team` `#cisa-kev`
+Built around strict telemetry honesty: every metric is explicitly tagged *measured*, *estimated*, or *simulated* — missing readings are never invented. Includes per-app data usage on Windows without admin rights (via WinRT records), a staged connection troubleshooter (`link → router → DNS → HTTPS → latency`), UPnP/open-port security scans, ISP outage black box reports, and optional redacted Claude/local-LLM explanations.  
+**Honest maturity:** CI-tested across Windows, Linux, and macOS; verified on real Windows 11 hardware over Ethernet and Wi-Fi (Linux/macOS run on captured OS output fixtures in CI). See [Usage Guide](https://github.com/qmmughal/internet-monitor/blob/main/docs/USAGE.md) & [OS Capabilities](https://github.com/qmmughal/internet-monitor/blob/main/docs/CAPABILITIES.md).
 
----
-
-### Generative AI
-
-#### [Frame](https://github.com/qmmughal/texttovideo) — *Local AI video studio: idea or photos → narrated, captioned video*
-> Storyboards, images, English & Urdu narration, word-synced captions and MP4s for Shorts/Reels/YouTube — all on your own computer, no cloud keys, no GPU required
-
-**Status: v1.2.0 released with a Windows installer, MIT licensed, 43 tests, CI on Windows/Linux/macOS plus Docker and installer builds; verified end to end on a real Windows 11 laptop.** A local Ollama model writes the storyboard (or a vision model narrates your photos), OpenVINO draws scene images on the CPU in ~15 s each, sherpa-onnx speaks English or Urdu offline (only commercially licensed voices), and Whisper or Windows speech times captions word by word before FFmpeg renders every social format in one job. Projects translate between English and Urdu with Urdu script enforced. A setup check reads RAM/GPU and installs models that fit. Honest caveats: Ollama has no text-to-video models, so real AI video clips go through ComfyUI (Wan 2.2 / LTX) and need an NVIDIA GPU — that path is implemented but untested here; Linux, macOS and Docker Compose are CI-verified, not tested on real hardware.
-
-[Source](https://github.com/qmmughal/texttovideo) · [Download](https://github.com/qmmughal/texttovideo/releases/latest) · [Changelog](https://github.com/qmmughal/texttovideo/blob/main/CHANGELOG.md)
-
-`Python` `FastAPI` `Next.js` `TypeScript` `FFmpeg` `Ollama` `OpenVINO` `Whisper` `#generative-ai` `#text-to-video` `#ai-video` `#local-ai` `#urdu`
+</details>
 
 ---
 
-### Enterprise .NET & Blazor
+<a id="books"></a>
+### 📚 AI System Design & Published Engineering Books
 
-#### [enterprise-starter-kit-v2](https://github.com/qmmughal/enterprise-starter-kit-v2) — *.NET 10 starter (preferred)*
-> Clean Architecture + CQRS + MediatR + Outbox + ABP patterns + Docker
+- **[ai-system-design-primer](https://github.com/qmmughal/ai-system-design-primer)** — Living 125-page book + repository for engineers shipping production LLM features, studying real failure postmortems (`mechanism → detection → fix → eval`), and preparing for 18+ AI system design interviews. `v1.0.0 · CC BY-SA 4.0 / MIT` · **[Read PDF →](https://raw.githubusercontent.com/qmmughal/ai-system-design-primer/main/book/The-AI-System-Design-Primer.pdf)**
 
-`C#` `.NET 10` `MediatR` `ABP Framework` `Docker` `#clean-architecture` `#cqrs` `#ddd` `#dotnet`
-
----
-
-#### [enterprise-starter-kit](https://github.com/qmmughal/enterprise-starter-kit) — *.NET 8 LTS track*
-> Same patterns on .NET 8 for teams staying on LTS
-
-`C#` `.NET 8` `MediatR` `ABP Framework` `PostgreSQL` `Redis` `#clean-architecture` `#cqrs` `#ddd` `#dotnet`
-
----
-
-#### [ckeditor5-blazor](https://github.com/qmmughal/ckeditor5-blazor) — *CKEditor 5 for Blazor*
-> Working CKEditor 5 + custom upload adapter for Blazor Server/WASM — **community reference; maintenance welcome**
-
-`Blazor` `CKEditor5` `JavaScript` `#blazor` `#wysiwyg` `#rich-text-editor`
-
-#### Also: [blazor-pdf-generator](https://github.com/qmmughal/blazor-pdf-generator) · [filestack-blazor](https://github.com/qmmughal/filestack-blazor) · [blazor-into-asp-net-core](https://github.com/qmmughal/blazor-into-asp-net-core)
+| Published Title | Focus | Link & Companion Code |
+| :--- | :--- | :--- |
+| **Building AI Agents with C# and .NET** | Designing, tooling, and orchestrating AI agents in C# on .NET | [Amazon →](https://www.amazon.com/dp/B0HR12GJ3W) |
+| **Building AI Agents with Python** | Production agent patterns and workflows in Python | [Amazon →](https://www.amazon.com/dp/B0HR1SQCXL) |
+| **Evaluating and Shipping AI Agents** | Testing, evaluation harnesses, and operations for agent systems | [Amazon →](https://www.amazon.com/dp/B0HRRP265M) |
+| **Local vs Cloud LLMs for Business** | Architectural cost, latency, and privacy trade-offs | [Amazon →](https://www.amazon.com/dp/B0HRRTZCYJ) |
+| **Sovereign AI vs Cloud AI vs Offline AI** | Deployment models for control, privacy, and connectivity | [Amazon →](https://www.amazon.com/dp/B0HSL5SXZ4) |
+| **Modernizing Legacy .NET with AI Agents** | Migrating .NET Framework 4.8 systems to .NET 10 with AI agents | [Gumroad →](https://mughalicious404.gumroad.com/l/modernizing-legacy-dotnet) · [Companion Repo](https://github.com/qmmughal/legacy-dotnet-modernization-ai) |
+| **Secure by Default: Defending .NET AI Agents, MCP Servers and APIs** *(2026)* | Defense-in-depth for .NET 10 AI agents, MCP servers, and red-team gates | [Companion Repo](https://github.com/qmmughal/secure-by-default-dotnet-agents) |
 
 ---
 
-### Databases
-
-#### [sql-recyclebin](https://github.com/qmmughal/sql-recyclebin) — *A recycle bin for SQL Server*
-> Undo an accidental `DELETE`/`UPDATE` with one command — no restore, no downtime
-
-Trigger-based capture with rows stored as JSON, so schema changes never break the safety net. Runs on every SQL Server edition since 2017, including Express. Source-available (PolyForm Noncommercial) with a commercial tier for production use. Also available as a PowerShell module — `Install-Module SqlRecycleBin` gives you 13 cmdlets (`Install-SqlRecycleBin`, `Restore-SqlRecycleBinLast`, etc.) instead of raw T-SQL.
-
-[Live site & pricing](http://sqlrecyclebin.com) · [Demo & docs](https://github.com/qmmughal/sql-recyclebin) · [PowerShell Gallery](https://www.powershellgallery.com/packages/SqlRecycleBin)
-
-`T-SQL` `SQL Server` `PowerShell` `#sql-server` `#dba-tools` `#disaster-recovery` `#powershell`
+> **Also public (Meta & Upstream OSS):** [`qmmughal`](https://github.com/qmmughal/qmmughal) (profile configuration & [`CASE-STUDIES.md`](CASE-STUDIES.md) · `3★`) · [`aspnetboilerplate`](https://github.com/qmmughal/aspnetboilerplate) (upstream OSS fork · `2★`)
 
 ---
 
-### Apps & utilities
+## ⚙️ Core Tech Stack
 
-#### [Internet Monitor](https://github.com/qmmughal/internet-monitor) — *Local-first internet & Wi-Fi monitor (formerly wifi-monitor)*
-> Answers "why is my internet slow?" and "which app is using it?" — any connection (Wi-Fi, Ethernet, VPN), with evidence for every conclusion
+**AI, Agents & Protocols**  
+![Anthropic Claude](https://img.shields.io/badge/Claude_%2F_Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-0F172A?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Semantic Kernel](https://img.shields.io/badge/Semantic_Kernel-512BD4?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge)
 
-**Status: working, MIT licensed, CI-tested on Windows, Linux and macOS (Python 3.9 / 3.12); verified on real Windows 11 hardware over Ethernet and Wi-Fi.** Linux and macOS run on captured command output in CI but haven't been tested on real hardware yet. A Python CLI plus a loopback-only local dashboard. It shows live upload/download for any connection type and per-app data usage. On Windows that needs no admin rights: it reads the system's own usage records. Other features: a staged troubleshooter (link → router → DNS → HTTPS → latency) that explains each finding, history with explainable anomaly alerts, Wi-Fi signal/channel/generation, and device discovery. Optional extras: Claude or local-LLM explanations (off by default, redacted), a token-authenticated multi-machine hub, Prometheus and Home Assistant/MQTT. Every value is tagged *measured*, *estimated* or *simulated* — nothing is invented to fill a gap.
+**Enterprise Backend & UI**  
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge)
+![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+![ABP Framework](https://img.shields.io/badge/ABP_Framework-1B2A4A?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
-[Source](https://github.com/qmmughal/internet-monitor) · [Usage guide](https://github.com/qmmughal/internet-monitor/blob/main/docs/USAGE.md) · [What each OS can measure](https://github.com/qmmughal/internet-monitor/blob/main/docs/CAPABILITIES.md)
-
-`Python` `JavaScript` `psutil` `WinRT` `Prometheus` `#networking` `#network-monitoring` `#diagnostics` `#local-first` `#privacy`
-
----
-
-#### [media-qa-bot](https://github.com/qmmughal/media-qa-bot) — *Ads campaign reconciliation*
-> Asana (source of truth) vs Google Ads / Meta — catch budget & date setup errors
-
-`TypeScript` `Asana` `Google Ads` `Meta` `#marketing-automation` `#adtech` `#data-quality`
-
----
-
-#### [car-maintenance](https://github.com/qmmughal/car-maintenance) — *.NET MAUI reference app*
-> Oil-change tracking on iOS/Android
-
-`C#` `.NET MAUI` `iOS` `Android` `#dotnet-maui` `#mobile-app` `#cross-platform`
-
----
-
-### Books & learning
-
-#### [The AI System Design Primer](https://github.com/qmmughal/ai-system-design-primer) — *Design production AI systems*
-> A 125-page book plus repository for engineers shipping LLM features and preparing for AI system design interviews
-
-**Status: v1.0.0, a living document updated as the field moves. Prose is CC BY-SA 4.0; code samples are MIT.**
-
-[Read the PDF](https://raw.githubusercontent.com/qmmughal/ai-system-design-primer/main/book/The-AI-System-Design-Primer.pdf) · [Source](https://github.com/qmmughal/ai-system-design-primer)
-
-`#ai` `#llm` `#rag` `#system-design` `#ai-engineering` `#interview-prep`
+**Data, Cloud & Security**  
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+![SQL Server](https://img.shields.io/badge/SQL_Server_%2F_T--SQL-CC2927?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)
 
 ---
 
-### GitHub Stats
+## 📊 GitHub Activity
+
+<div align="center">
 
 <a href="https://github.com/qmmughal">
   <img height="165" src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=qmmughal&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=86400" alt="Qaiser Mehmood GitHub Stats" />
@@ -284,19 +243,30 @@ Trigger-based capture with rows stored as JSON, so schema changes never break th
   <img height="165" src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=qmmughal&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Qaiser Mehmood Top Languages" />
 </a>
 
+</div>
+
 ---
 
-### Let's connect
+<a id="talent-tags"></a>
+## 🏷️ Top-Talent Search & Recruiter Tags
 
-> *"Build things that matter. Open source what you can. Label maturity honestly."*
+- **Executive & Principal Roles:** `Principal Software Architect` · `Enterprise AI Architect` · `Staff .NET Architect` · `AI Engineering Lead` · `Fractional CTO` · `Legacy Modernization Architect` · `MCP & Agentic Systems Consultant` · `Technical Mentor` · `Published Technical Author`
+- **Trending AI & Agentic Keywords:** `#agentic-ai` `#ai-agents` `#multi-agent-systems` `#model-context-protocol` `#mcp-server` `#claude-code` `#claude-agent-sdk` `#openai-agents-sdk` `#langgraph` `#langchain` `#semantic-kernel` `#rag` `#pgvector` `#llmops` `#ai-observability` `#ai-security` `#prompt-injection-defense` `#llm-dlp` `#ai-finops` `#slm-routing` `#local-first-ai` `#sovereign-ai` `#ollama` `#ai-evals`
+- **Enterprise .NET, Web & Cloud Keywords:** `#dotnet` `#dotnet-10` `#csharp` `#aspnet-core` `#blazor` `#blazor-server` `#blazor-wasm` `#abp-framework` `#aspnet-zero` `#roslyn` `#clean-architecture` `#cqrs` `#ddd` `#mediatr` `#ef-core` `#yarp` `#corewcf` `#sql-server` `#postgresql` `#redis` `#azure` `#azure-ai-foundry` `#docker` `#python` `#fastapi` `#typescript` `#react` `#nextjs`
+- **Engagement & Availability:** `#available-for-hire` `#top-talent` `#contract-architect` `#enterprise-consulting` `#book-consultation` `#1-on-1-mentorship` `#staff-augmentation` `#remote-global` `#us-eu-au-gcc`
 
-**Open to contract work** in Blazor/.NET architecture and AI agent tooling — reach out via the site below.
+---
 
-What that looks like in practice: production ABP/Blazor enterprise architecture (see the starter kits above), paired with Claude Code skills that automate the exact review process this account itself went through — a sharper offer than generic ".NET developer available for hire."
+<div align="center">
 
-See [shipped work in CASE-STUDIES.md](CASE-STUDIES.md) for working software, not just source.
+### Ready to Ship Production AI or Modernize Enterprise .NET?
 
-[![GitHub](https://img.shields.io/badge/GitHub-qmmughal-181717?style=for-the-badge&logo=github)](https://github.com/qmmughal)
-[![Website](https://img.shields.io/badge/Site-qaisermehmood.info-0A66C2?style=for-the-badge)](http://www.qaisermehmood.info)
+[![Book Consultation](https://img.shields.io/badge/Book_Consultation-1%3A1_Session_%28First_15m_Free%29-10B981?style=for-the-badge&logo=codementor&logoColor=white)](https://www.codementor.io/@qaisermughal)
+[![Hire Me on Upwork](https://img.shields.io/badge/Hire_Me-Upwork_100%25_JSS-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~018378ac4612fbc3d6)
+[![Hire a Team](https://img.shields.io/badge/Hire_a_Team-92_Logics_%2848h_Kickoff%29-4F46E5?style=for-the-badge&logo=rocket&logoColor=white)](https://www.92logics.com/contact-us/)
+[![Website](https://img.shields.io/badge/Website-qaisermehmood.info-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.qaisermehmood.info)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge)](https://pk.linkedin.com/in/qaisermehmood)
 
-*If a project helped you, a star helps others find it.*
+*If any of these open-source tools saved you hours, a ⭐ star helps other engineers find them.*
+
+</div>
